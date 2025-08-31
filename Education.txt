@@ -4,3 +4,6 @@ High School: Ampayon National High School
 Year Graduated: 2020-2021
 Senior High School: Ampayon National High School
 Year Graduated: 2022-2023
+College: Caraga State University Cabadbaran Campus(CSUCC)
+Program: BS Information Technology
+Year Level: 3rd Year
