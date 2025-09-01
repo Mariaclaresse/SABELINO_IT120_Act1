@@ -4,3 +4,9 @@ LastName: Sabelino
 Age: 21
 Birthdate: August 24, 2004
 Contacts: onilebas.mariaclaresse@gmail.com
+Birthplace: Agusan Del Norte, Taguibo Butuan City
+Religion: Roman Catholic
+Father's Name: Gerwin L. Sabelino
+Father's Occupation: DPWH(Bakho Operator)
+Mother's Name: Azenit C. Sabelino
+Mother's Occupation: Housewife, Vendor
